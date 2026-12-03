@@ -1,482 +1,469 @@
-# 👋 Hi, I'm Pavan Kumar Gummadi
+# 👋 Hi, I'm **Pavan Kumar Gummadi**
 
-## ☁️ GCP Data Engineer | Google Cloud | BigQuery | Python | SQL | Airflow | Terraform
+### ☁️ **GCP Data Engineer | BigQuery | Python | SQL | Airflow | Terraform**
 
-GCP Data Engineer with **4+ years of experience** designing, developing, and supporting **scalable data engineering solutions on Google Cloud Platform**.
+**4+ years of experience** building scalable **data pipelines, cloud data platforms, ETL/ELT workflows, and analytics solutions on Google Cloud Platform.**
 
-Experienced in building **end-to-end batch and event-driven data pipelines**, developing data warehouse solutions using **BigQuery**, implementing ETL/ELT processes, and orchestrating production workflows using **Apache Airflow / Cloud Composer**.
+I specialize in designing **reliable, automated, production-oriented data pipelines** using GCP services, with strong hands-on experience in **BigQuery, Cloud Storage, Cloud SQL, Cloud Functions, Cloud Run, Eventarc, Cloud Composer, Python, SQL, and Terraform.**
 
-Hands-on experience across **Google Cloud Storage, BigQuery, Cloud SQL, Cloud Functions, Cloud Run, Eventarc, Cloud Composer, Cloud Scheduler, IAM, Secret Manager, and Terraform**, with a strong focus on reliability, scalability, data quality, and automation.
+\<br>
 
----
 
-# 🚀 GCP Data Engineering
 
-### ☁️ Google Cloud Platform
 
-* BigQuery
-* Google Cloud Storage (GCS)
-* Cloud SQL
-* Cloud Functions
-* Cloud Run
-* Eventarc
-* Cloud Composer
-* Cloud Scheduler
-* Secret Manager
-* IAM
-* Cloud Logging
-* Cloud Monitoring
 
-### 🔄 Data Engineering & ETL
+\
 
-* ETL / ELT Pipeline Development
-* Batch Data Processing
-* Event-Driven Data Pipelines
-* API Data Ingestion
-* Incremental Data Processing
-* Data Transformation
-* Data Validation
-* Data Quality Checks
-* Error Handling & Retry Mechanisms
-* Audit & Operational Logging
-
-### 🏢 Data Warehousing
-
-* BigQuery Data Warehouse
-* Star Schema
-* Dimensional Modeling
-* Fact & Dimension Tables
-* Slowly Changing Dimensions (SCD Type 1 / Type 2)
-* UPSERT / MERGE Operations
-* Partitioning
-* Clustering
-* Query Optimization
-* Cost Optimization
-
-### 🔧 Data Pipeline Development
-
-* Python
-* SQL
-* Apache Airflow
-* Cloud Composer
-* BigQuery SQL
-* REST APIs
-* JSON
-* Git
-
-### ⚡ BigQuery
-
-* External & Native Tables
-* Partitioned Tables
-* Clustered Tables
-* MERGE Statements
-* Window Functions
-* CTEs
-* Analytical SQL
-* Query Optimization
-* Data Retention
-* Cost Optimization
-
-### 🐍 Programming
-
-* Python
-* SQL
-* Bash
 
 ---
 
-# 🏗️ Data Engineering Architecture
+## 🧑‍💻 About Me
 
-I design data platforms using a **layered architecture** to separate raw ingestion, transformation, curated datasets, and analytics.
+\<table> \<tr> \<td width="50%">
 
-```text
-                 External Data Sources
-                         │
-                         ▼
-              APIs / Applications / Files
-                         │
-                         ▼
-                GCP Data Ingestion
-             Cloud Functions / Cloud Run
-                         │
-                         ▼
-                  Cloud Storage
-                  Raw / Landing Layer
-                         │
-                         ▼
-                    Eventarc
-                         │
-                         ▼
-                 BigQuery Bronze
-                  Raw Data Layer
-                         │
-                         ▼
-                 BigQuery Silver
-              Cleaned / Transformed
-                         │
-                         ▼
-                  BigQuery Gold
-             Curated Business Layer
-                         │
-                         ▼
-                Analytics / BI
-                  Looker Studio
-```
+### ☁️ Data Engineering
 
-For production workflows, orchestration can be handled through:
+- 🚀 End-to-end GCP data pipelines
+- 🏗️ BigQuery data warehouse architecture
+- 🔄 ETL / ELT development
+- ⚡ Batch & event-driven processing
+- 🧩 Bronze → Silver → Gold architecture
+- 📊 Data modeling & analytics
 
-```text
-Cloud Composer / Apache Airflow
-              │
-              ├── Ingestion
-              ├── Data Validation
-              ├── Transformation
-              ├── Data Quality
-              ├── Audit Logging
-              └── Notifications
-```
+\</td>
+
+\<td width="50%">
+
+### ⚙️ Engineering Practices
+
+- 🐍 Python & SQL
+- 🔄 Apache Airflow / Cloud Composer
+- 🏗️ Terraform infrastructure
+- 🔐 IAM & Secret Manager
+- 📈 Monitoring & observability
+- 🚀 CI/CD automation
+
+\</td> \</tr> \</table>
+
+---
+
+# ☁️ GCP Data Engineering Stack
+
+### 🏗️ Data Platform
+
+
+\
+
+
+### 🔄 Processing & Orchestration
+
+
+
+\
+
+
+### 🧮 Data & Programming
+
+
+\
+
+
+### 🛠️ Infrastructure & Automation
+
+
+\
+
 
 ---
 
 # 🚀 Featured Project
 
-## AtmosData – End-to-End GCP Data Engineering Platform
+## 🌦️ AtmosData — End-to-End GCP Data Engineering Platform
 
-**AtmosData** is an end-to-end cloud data engineering platform built on Google Cloud Platform.
+> **API → Cloud Function → GCS → Eventarc → BigQuery → Airflow → Gold Layer → Looker Studio**
 
-The project demonstrates how real-world data can be ingested from external APIs, stored in a raw layer, processed through multiple warehouse layers, transformed using SQL, and consumed through an analytics dashboard.
+AtmosData is an end-to-end **cloud data engineering platform** built on Google Cloud Platform for ingesting, processing, transforming, auditing, and analyzing weather data.
 
-### 🔹 Key Responsibilities
+### 🔥 What I Built
 
-* Designed the overall GCP data pipeline architecture
-* Developed Python-based API ingestion pipelines
-* Implemented automated data ingestion using Cloud Functions
-* Stored raw data in Google Cloud Storage
-* Implemented event-driven processing using Eventarc
-* Designed Bronze, Silver, and Gold BigQuery layers
-* Developed complex SQL transformations
-* Implemented UPSERT / MERGE processing
-* Implemented SCD Type 2 logic
-* Designed partitioned and clustered BigQuery tables
-* Implemented Cloud SQL operational and audit tables
-* Developed Apache Airflow DAGs using Cloud Composer
-* Implemented pipeline monitoring and audit logging
-* Added automated email notifications
-* Provisioned infrastructure using Terraform
-* Automated deployments using GitHub Actions
-* Built Looker Studio dashboards on curated Gold datasets
+| Area               | Implementation                       |
+| ------------------ | ------------------------------------ |
+| 📥 Ingestion       | OpenWeatherMap API + Cloud Functions |
+| 🗄️ Storage        | Google Cloud Storage                 |
+| ⚡ Event Processing | Eventarc                             |
+| 🥉 Raw Data        | BigQuery Bronze                      |
+| 🥈 Transformation  | BigQuery Silver                      |
+| 🥇 Analytics       | BigQuery Gold                        |
+| 🔄 Orchestration   | Cloud Composer / Apache Airflow      |
+| 🛢️ Operations     | Cloud SQL                            |
+| 🏗️ Infrastructure | Terraform                            |
+| 🚀 CI/CD           | GitHub Actions                       |
+| 📊 Visualization   | Looker Studio                        |
+| 🔔 Notifications   | Automated Email Alerts               |
 
-### 🔹 GCP Services
+### 🧠 Data Engineering Concepts
 
-`BigQuery` `Cloud Storage` `Cloud Functions` `Cloud Run` `Eventarc` `Cloud SQL` `Cloud Composer` `Cloud Scheduler` `Secret Manager` `IAM`
-
-Repository:
-
-https://github.com/cloudwithpavan/AtmosData
+`ETL` `ELT` `Incremental Processing` `UPSERT` `MERGE` `SCD Type 2` `Partitioning` `Clustering` `Data Quality` `Audit Logging`
 
 ---
 
-# 📊 Data Warehouse Design
+# 🏗️ Architecture
 
-The project follows a **Bronze → Silver → Gold** architecture.
+\<p align="center">
 
-### 🥉 Bronze Layer
+\<img src="[https://raw.githubusercontent.com/cloudwithpavan/AtmosData/main/docs/outputs/architecture.png](https://raw.githubusercontent.com/cloudwithpavan/AtmosData/main/docs/outputs/architecture.png)" width="900">
 
-Stores ingested data with minimal transformation.
+\</p>
 
-* Raw API data
-* Audit metadata
-* Ingestion timestamps
-* Source information
-
-### 🥈 Silver Layer
-
-Responsible for cleaning and standardizing the data.
-
-* Data cleansing
-* Type conversion
-* Deduplication
-* Data validation
-* Business transformations
-
-### 🥇 Gold Layer
-
-Contains analytics-ready datasets.
-
-* Business-level aggregations
-* Dimension tables
-* Fact-style analytical tables
-* Historical records
-* Dashboard-ready datasets
-
----
-
-# 🔄 Data Engineering Concepts
-
-### Data Processing
-
-* Full Load
-* Incremental Load
-* CDC Concepts
-* UPSERT
-* MERGE
-* Deduplication
-* SCD Type 1
-* SCD Type 2
-
-### BigQuery Optimization
-
-* Partitioning
-* Clustering
-* Predicate Filtering
-* Query Optimization
-* Reducing Data Scanned
-* Cost Optimization
-
-### Pipeline Reliability
-
-* Retry Mechanisms
-* Error Handling
-* Audit Logging
-* Data Validation
-* Pipeline Monitoring
-* Failure Notifications
-* Operational Metadata
-
----
-
-# ⚙️ Workflow Orchestration
-
-### Apache Airflow / Cloud Composer
-
-Experienced in designing DAG-based workflows for:
-
-* Data ingestion
-* Dependency management
-* SQL transformations
-* Data quality validation
-* BigQuery processing
-* Pipeline monitoring
-* Failure handling
-* Notifications
-* Scheduled execution
-
-Example workflow:
+### 🔄 Pipeline Flow
 
 ```text
-        Start
-          │
-          ▼
-   API Data Ingestion
-          │
-          ▼
-   Raw Data → GCS
-          │
-          ▼
-    Data Validation
-          │
-          ▼
-   BigQuery Bronze
-          │
-          ▼
-   Silver Transformation
-          │
-          ▼
-     Gold Layer
-          │
-          ▼
-   Data Quality Check
-          │
-          ▼
-     Notification
+                    🌐 OpenWeatherMap API
+                             │
+                             ▼
+                    ☁️ Cloud Function
+                             │
+                             ▼
+                    🪣 Cloud Storage
+                       Raw / Landing
+                             │
+                             ▼
+                         ⚡ Eventarc
+                             │
+                             ▼
+                    🥉 BigQuery Bronze
+                             │
+                             ▼
+                    🥈 BigQuery Silver
+                       Transformations
+                             │
+                             ▼
+                     🥇 BigQuery Gold
+                             │
+                             ▼
+                      📊 Looker Studio
 ```
 
 ---
 
-# 🧮 SQL & BigQuery Expertise
+# 🧱 Modern Data Warehouse Design
 
-Strong SQL experience with:
+\<table>
+\<tr>
+\<td align="center" width="33%">
 
-* Complex JOINs
-* CTEs
-* Window Functions
-* CASE Expressions
-* Aggregations
-* Subqueries
-* MERGE Statements
-* Deduplication
-* Ranking Functions
-* Date & Timestamp Functions
-* Analytical Queries
-* Slowly Changing Dimensions
-* Incremental Processing
+### 🥉 BRONZE
+
+**Raw Data**
+
+API data
+Minimal transformation
+Audit metadata
+Ingestion timestamps
+
+\</td>
+
+\<td align="center" width="33%">
+
+### 🥈 SILVER
+
+**Clean Data**
+
+Data cleansing
+Deduplication
+Standardization
+Business transformations
+
+\</td>
+
+\<td align="center" width="33%">
+
+### 🥇 GOLD
+
+**Analytics Ready**
+
+Aggregations
+Dimensions
+Historical data
+Dashboard datasets
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-# 🐍 Python for Data Engineering
+# 🔄 Data Engineering Expertise
 
-Python is used for building and automating data engineering workflows.
+### 📥 Data Ingestion
 
-### Areas of Experience
+- REST API ingestion
+- JSON processing
+- Batch ingestion
+- Event-driven ingestion
+- Cloud Storage landing zones
+- Incremental data loading
 
-* API integration
-* JSON processing
-* Data validation
-* File processing
-* Cloud service integration
-* Pipeline automation
-* Exception handling
-* Logging
-* Email notifications
-* Database connectivity
+### 🧮 BigQuery
+
+- Data warehouse design
+- Partitioning
+- Clustering
+- MERGE / UPSERT
+- Window functions
+- Complex SQL transformations
+- Query optimization
+- Cost optimization
+
+### 🧩 Data Modeling
+
+- Fact & Dimension modeling
+- Star schema
+- SCD Type 1
+- SCD Type 2
+- Historical tracking
+- Business aggregations
+
+### 🔄 Pipeline Reliability
+
+- Data quality validation
+- Error handling
+- Retry mechanisms
+- Audit logging
+- Pipeline monitoring
+- Failure notifications
 
 ---
 
-# 🛠️ Infrastructure & Automation
+# 🐍 Python + SQL
 
-### Terraform
+### Python
 
-* GCP Infrastructure Provisioning
-* BigQuery Resources
-* Cloud Storage
-* Cloud Functions
-* Cloud Run
-* Cloud SQL
-* IAM
-* Secret Manager
-* Cloud Scheduler
-* Eventarc
-* Cloud Composer
+```text
+API Integration
+      ↓
+JSON Processing
+      ↓
+Data Validation
+      ↓
+Transformation
+      ↓
+Cloud Service Integration
+      ↓
+Logging & Error Handling
+```
 
-### CI/CD
+### SQL
 
-* GitHub Actions
-* Automated Terraform deployment
-* Infrastructure validation
-* Deployment workflows
-* Environment management
+```text
+JOINs
+CTEs
+Window Functions
+MERGE
+UPSERT
+Deduplication
+Aggregations
+Date / Timestamp Functions
+Analytical Queries
+SCD Type 2
+```
+
+---
+
+# 🔄 Apache Airflow / Cloud Composer
+
+I build DAG-based workflows for:
+
+| Workflow          | Purpose                     |
+| ----------------- | --------------------------- |
+| 📥 Ingestion      | API / file ingestion        |
+| 🧹 Validation     | Data quality checks         |
+| 🔄 Transformation | BigQuery SQL processing     |
+| 🥈 Silver         | Clean & standardize         |
+| 🥇 Gold           | Business transformations    |
+| 📋 Audit          | Pipeline execution tracking |
+| 🔔 Notification   | Success / failure alerts    |
+
+---
+
+# 🏗️ Infrastructure as Code
+
+## Terraform
+
+I use Terraform to provision and manage GCP infrastructure including:
+
+`BigQuery` `GCS` `Cloud Functions` `Cloud Run` `Cloud SQL` `Eventarc` `Cloud Composer` `Cloud Scheduler` `IAM` `Secret Manager`
+
+### 🚀 CI/CD
+
+```text
+GitHub
+   │
+   ▼
+GitHub Actions
+   │
+   ▼
+Terraform Validation
+   │
+   ▼
+Terraform Plan
+   │
+   ▼
+Approval
+   │
+   ▼
+Terraform Apply
+   │
+   ▼
+GCP Infrastructure
+```
 
 ---
 
 # 🔐 Security & Production Practices
 
-* IAM-based access control
-* Service Accounts
-* Secret Manager
-* Least-privilege access
-* Uniform Bucket-Level Access
-* Public Access Prevention
-* Secure API credentials
-* Audit Logging
-* Environment-specific configuration
+🔐 IAM & Service Accounts
+🔑 Secret Manager
+🛡️ Least-Privilege Access
+🪣 Uniform Bucket-Level Access
+🚫 Public Access Prevention
+📋 Audit Logging
+🔒 Secure Credential Management
+🌍 Environment-Specific Configuration
 
 ---
 
-# 📈 Monitoring & Operations
+# 📊 Monitoring & Operations
 
-* Cloud Logging
-* Cloud Monitoring
-* Pipeline Audit Logs
-* Error Logs
-* Data Quality Monitoring
-* Failure Notifications
-* Operational Dashboards
+**Cloud Monitoring**
+
+**Cloud Logging**
+
+**Pipeline Audit Logs**
+
+**Error Logs**
+
+**Data Quality Checks**
+
+**Failure Notifications**
+
+**Operational Dashboards**
 
 ---
 
-# ⚙️ DevOps & Cloud Skills
+# ⚙️ DevOps & Cloud
 
-While my primary focus is **Data Engineering**, I also have hands-on experience with cloud infrastructure automation and DevOps practices.
+> My primary focus is **GCP Data Engineering**, with DevOps and cloud infrastructure automation as supporting skills.
 
-### Containerization & Orchestration
+### 🐳 Containers
 
-* Docker
-* Kubernetes
-* AKS
-* Helm
 
-### CI/CD
+\
 
-* Azure DevOps
-* GitHub Actions
 
-### Infrastructure as Code
+### ☁️ Cloud
 
-* Terraform
+\
 
-### Monitoring
 
-* Prometheus
-* Grafana
+### 📈 Monitoring
 
-### Security
+\
 
-* Trivy
-* Azure Key Vault
 
-### Performance Testing
+### 🔒 Security
 
-* k6
+
 
 ---
 
 # 🚀 DevOps Project
 
-## End-to-End DevOps Platform on Azure AKS
+## ☸️ End-to-End DevOps Platform on Azure AKS
 
 Production-style DevOps platform demonstrating:
 
-* Azure DevOps CI/CD
-* Docker containerization
-* Kubernetes deployment
-* Helm
-* Terraform
-* Trivy security scanning
-* Prometheus
-* Grafana
-* Horizontal Pod Autoscaling
-* Dev / Prod environments
+**Azure DevOps → Docker → Kubernetes → Helm → AKS**
 
-Repository:
+with:
 
-https://github.com/cloudwithpavan/aks-devops-project
+- Terraform infrastructure
+- CI/CD pipelines
+- Container vulnerability scanning
+- Prometheus monitoring
+- Grafana dashboards
+- Horizontal Pod Autoscaling
+- Dev / Prod environments
+
+🔗 **Repository:**
+[https://github.com/cloudwithpavan/aks-devops-project](https://github.com/cloudwithpavan/aks-devops-project)
 
 ---
 
-# 🎯 Current Technical Focus
+# 📊 GitHub Activity
+
+\<p align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=cloudwithpavan&show_icons=true&theme=transparent&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=cloudwithpavan\&show_icons=true\&theme=transparent\&hide_border=true\&count_private=true)" height="165">
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=cloudwithpavan&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=cloudwithpavan\&layout=compact\&theme=transparent\&hide_border=true)" height="165">
+
+\</p>
+
+---
+
+# 🎯 What I Work With
 
 ```text
-GCP Data Engineering
-        │
-        ├── BigQuery
-        ├── Python
-        ├── SQL
-        ├── Apache Airflow
-        ├── Cloud Composer
-        ├── Cloud Storage
-        ├── Cloud SQL
-        ├── Cloud Functions
-        ├── Cloud Run
-        ├── Eventarc
-        ├── Terraform
-        └── GitHub Actions
+┌─────────────────────────────────────────────────────┐
+│                  GCP DATA ENGINEERING                │
+├─────────────────────────────────────────────────────┤
+│                                                     │
+│  ☁️ GCP        →  BigQuery • GCS • Cloud SQL       │
+│                                                     │
+│  🔄 Pipelines  →  ETL • ELT • Incremental Loads    │
+│                                                     │
+│  🧩 Modeling   →  Star Schema • SCD • Dimensions   │
+│                                                     │
+│  🐍 Python     →  APIs • Automation • Processing    │
+│                                                     │
+│  🧮 SQL        →  Analytics • MERGE • Optimization  │
+│                                                     │
+│  🔄 Airflow    →  DAGs • Orchestration • Scheduling │
+│                                                     │
+│  🏗️ Terraform  →  Infrastructure Automation        │
+│                                                     │
+│  🚀 CI/CD      →  GitHub Actions                    │
+│                                                     │
+└─────────────────────────────────────────────────────┘
 ```
 
 ---
 
-# 📫 Connect With Me
+# 📫 Let's Connect
 
-**Pavan Kumar Gummadi**
+\<p align="center">
 
-📧 **Email:**  
-pavan7071@gmail.com
+\<a href="mailto\:pavan7071\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-pavan7071%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-pavan7071%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)">
+\</a>
 
-🔗 **LinkedIn:**  
-https://www.linkedin.com/in/pavan-kumar-gummadi-3a63bb246/
+\<a href="[https://www.linkedin.com/in/pavan-kumar-gummadi-3a63bb246/](https://www.linkedin.com/in/pavan-kumar-gummadi-3a63bb246/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Pavan%20Kumar%20Gummadi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Pavan%20Kumar%20Gummadi-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">
+\</a>
 
-📱 **Phone:**  
-+91 8328439275
+\</p>
 
 ---
 
-⭐ **Interested in GCP Data Engineering, BigQuery, Cloud Data Platforms, and scalable data pipelines? Feel free to explore my repositories.**
+\<p align="center">
+
+### ☁️ Building Data Platforms on GCP
+
+### 🚀 Automating Data Pipelines
+
+### 📊 Turning Data into Analytics
+
+**⭐ Explore my repositories to see my projects and implementations.**
+
+\</p>
